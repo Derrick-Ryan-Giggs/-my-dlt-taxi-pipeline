@@ -35,6 +35,28 @@ python taxi_pipeline.py
 
 On success, `dlt` will extract, normalize, and load the data into DuckDB.
 
+## Visualize the data (optional)
+
+This repo includes a small script that reads from `taxi_pipeline.duckdb` and saves a few charts as PNGs.
+
+Install visualization dependencies:
+
+```bash
+pip install duckdb pandas matplotlib seaborn
+```
+
+Run the visualization:
+
+```bash
+python viz.py
+```
+
+Outputs are written to:
+
+- `plots/trips_per_day.png`
+- `plots/distributions.png`
+- `plots/total_vs_distance.png`
+
 ## Explore the data (optional)
 
 If you have DuckDB installed:
